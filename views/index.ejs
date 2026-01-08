@@ -9,7 +9,8 @@
     <h1>Messages</h1>
     <ul>
         <% messages.forEach(message => { %>
-            <li><%= message.user %>: <%= message.text %> - <%= message.added %> </li>
+            <li><%= message.user %>: <%= message.text %> - <%= message.added %> <a href="/full/<%= message.user %>">open</a>
+</li>
         <% }) %>
     </ul>
 

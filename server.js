@@ -7,6 +7,8 @@ const path = require('node:path');
 
 const newRoute = require('./routes/newRoute')
 
+const full = require('./routes/full');
+
 app.use(express.urlencoded({ extended: true }));
 
 
@@ -19,6 +21,7 @@ app.get('/', (req, res) =>{
 });
 
 app.use('/new', newRoute);
+app.use('/full', full);
 
 const port = process.env.PORT || 3000;
 app.listen(port, () =>{
